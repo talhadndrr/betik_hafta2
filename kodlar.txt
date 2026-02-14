@@ -1,0 +1,151 @@
+import random
+
+dizi = ['gulsenem', 'nasiba', 'guncha', 'huseyin']
+
+for i in range(len(dizi)):
+    print(i)
+    print(dizi[i])
+
+
+
+
+
+
+import random
+for i in range(10):
+    r = random.random()
+    print(r)
+    if r>0.5:
+        print('tura')
+    else:
+        print('yazi')
+
+
+
+
+
+
+import random
+sayac_yazi=0
+sayac_tura=0
+for i in range(20000):
+    r = random.random()
+    print(r)
+    if r>0.5:
+        sayac_tura+=1
+    else:
+        sayac_yazi+=1
+        print('yazi sayısı : ',sayac_yazi)
+        print('tura sayısı', sayac_tura)
+      
+
+
+
+
+
+
+dizi = ['gulsenem', 'nasiba', 'guncha', 'huseyin']
+try:
+    sayac= 0
+    while True:
+        print(dizi[sayac])
+        sayac+=1
+
+except:
+    print(sayac)
+
+
+
+
+
+
+dizi = ['gulsenem', 'nasiba', 'guncha', 'huseyin']
+try:
+    sayac= 0
+    while True:
+        y=(dizi[sayac])
+        sayac+=1
+
+except:
+    print(sayac)
+
+
+
+
+
+
+
+
+
+dizi = ['gulsenem', 'nasiba', 'guncha', 'huseyin']
+
+def veli(sist):
+    sayac = 0
+    try:
+        while True:
+            _ = sist[sayac]
+            sayac += 1
+    except IndexError:
+        print(sayac)
+
+veli(dizi)
+
+
+
+
+
+
+
+
+dizi = ['gulsenem', 'nasiba', 'guncha', 'huseyin']
+
+def veli(sist):
+    sayac = 0
+    try:
+        while True:
+            _ = sist[sayac]
+            sayac += 1
+    except
+        pass
+    return sayac
+
+
+
+def Tekil(deger):
+    if deger%2==0:
+        print('cift')
+    else:
+        print('tek')
+
+
+
+
+
+
+
+def resi(deger):
+    if deger<20:
+        print('alım yap')
+    elif deger>80:
+        print('lot satışı yap')
+    else:
+        print('pozisyonunu koru')
+
+
+
+
+
+
+
+from main import resi
+while True:
+    r=random.randint(1,100)
+    rsi(r)
+
+
+
+
+
+
+
+
